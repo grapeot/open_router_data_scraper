@@ -87,7 +87,7 @@
 
    ```bash
    {{ORDS_AGY_BIN}} --print "Read /absolute/path/to/tmp/ords_digest_<date>/prompt.md; follow it and write the article to /absolute/path/to/tmp/ords_digest_<date>/article.md." \
-     --model gemini-3.8-flash-high \
+     --model gemini-4-neon-high \
      --mode accept-edits \
      --sandbox \
      --dangerously-skip-permissions \
